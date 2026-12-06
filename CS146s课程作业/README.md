@@ -14,7 +14,7 @@ This is the home of the assignments for [CS146S: The Modern Software Developer](
 
 Week 4–5 的 `assignment.md` 与 `writeup.md` 于 **2026-11-07** 从[官方作业仓库](https://github.com/mihail911/modern-software-dev-assignments)原样同步，固定来源提交为 [`df18839`](https://github.com/mihail911/modern-software-dev-assignments/commit/df18839a8174ca57edad89c03948bd295459c9c0)：[Week 4 原文](https://github.com/mihail911/modern-software-dev-assignments/tree/df18839a8174ca57edad89c03948bd295459c9c0/week4) · [Week 5 原文](https://github.com/mihail911/modern-software-dev-assignments/tree/df18839a8174ca57edad89c03948bd295459c9c0/week5)。后续刷新时应对照来源差异，保留已经填写的个人作答。
 
-当前 Week 4–5 仅包含作业要求和未填写的作答模板，尚未编写目标仓库的 Agent 配置或运行 Droid 就绪度报告。学习时可配合[第 7 节：定制 Agent 配置](../CS146S_第07节课_2026-10-13_定制Agent配置.md)和[第 10 节：Agent Readiness 与可验证性](../CS146S_第10节课_2026-10-22_AgentReadiness与可验证性.md)阅读。
+当前 Week 4–5 仅包含作业要求和未填写的作答模板，尚未编写目标仓库的 Agent 配置或运行 Droid 就绪度报告。学习时可配合[第 7 节：定制 Agent 配置](../CS146S_第07节课_2026-10-13_定制Agent配置.md)和[第 8 节：Agent Readiness 与可验证性](../CS146S_第08节课_2026-10-22_AgentReadiness与可验证性.md)阅读。
 
 ## Repo Setup
 These steps work with Python 3.12.

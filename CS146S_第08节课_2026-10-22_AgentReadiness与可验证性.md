@@ -1,10 +1,10 @@
-# CS146S 第 10 节课学习笔记：Agent Readiness（智能体就绪度）与可验证性
+# CS146S 第 8 节课学习笔记：Agent Readiness（智能体就绪度）与可验证性
 
 > **课程**：Stanford CS146S *The Modern Software Developer*（Fall 2026）
-> **讲次**：第 10 节课（2026-10-22，周四嘉宾讲座）
+> **讲次**：第 8 节课（2026-10-22，周四嘉宾讲座）
 > **讲者**：Eno Reyes（Factory 联合创始人兼 CTO）
 > **课程安排**：[课程官网](https://themodernsoftware.dev) · *Guest: Eno Reyes (CTO @ Factory)*
-> **配套阅读**：[代码库就绪与后台编码 Agent](CS146S_第10节课_2026-10-22_代码库就绪与后台编码Agent.md)。本文聚焦嘉宾讲座中的可验证性与就绪度模型，结合演讲、工程案例和官方文档展开。
+> **配套阅读**：[代码库就绪与后台编码 Agent](CS146S_第08节课_2026-10-22_代码库就绪与后台编码Agent.md)。本文聚焦嘉宾讲座中的可验证性与就绪度模型，结合演讲、工程案例和官方文档展开。
 
 > **If you can verify it, an agent can solve it.**
 > 能被验证的问题，Agent 就能解决。
